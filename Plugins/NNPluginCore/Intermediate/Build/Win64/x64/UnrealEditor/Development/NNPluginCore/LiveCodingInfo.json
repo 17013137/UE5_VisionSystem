@@ -1,0 +1,9 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NNPluginCore.cpp.obj": [
+			"NNPluginCore.cpp.obj",
+			"NNPluginUtils.cpp.obj"
+		]
+	}
+}

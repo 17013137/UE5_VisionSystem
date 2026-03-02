@@ -1,0 +1,37 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NNFundamental.cpp.obj": [
+			"NNCoopGameMode.gen.cpp.obj",
+			"NNCoopGameState.gen.cpp.obj",
+			"NNCoopPlayerController.gen.cpp.obj",
+			"NNCoopPlayerState.gen.cpp.obj",
+			"NNFunctionLibrary.gen.cpp.obj",
+			"NNFundamental.init.gen.cpp.obj",
+			"NNNetworkManager.gen.cpp.obj",
+			"NNRootInstance.gen.cpp.obj",
+			"NNSceneBase.gen.cpp.obj",
+			"NNSceneManager.gen.cpp.obj",
+			"NNStateBase.gen.cpp.obj",
+			"NNStateMachine.gen.cpp.obj",
+			"NNTableManager.gen.cpp.obj",
+			"NNWidgetManager.gen.cpp.obj",
+			"NNNetworkManager.cpp.obj",
+			"NNSceneManager.cpp.obj",
+			"NNTableManager.cpp.obj",
+			"NNWidgetManager.cpp.obj",
+			"NNCoopGameMode.cpp.obj",
+			"NNCoopGameState.cpp.obj",
+			"NNCoopPlayerController.cpp.obj",
+			"NNCoopPlayerState.cpp.obj",
+			"NNDefine.cpp.obj",
+			"NNFunctionLibrary.cpp.obj",
+			"NNRootInstance.cpp.obj",
+			"NNSingleton.cpp.obj",
+			"NNStateBase.cpp.obj",
+			"NNStateMachine.cpp.obj",
+			"NNSceneBase.cpp.obj",
+			"NNFundamental.cpp.obj"
+		]
+	}
+}

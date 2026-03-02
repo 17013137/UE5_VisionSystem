@@ -1,0 +1,14 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-AdvancedSessions.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Intermediate\Build\Win64\x64\prjnsEditor\Development\Engine\SharedPCH.Engine.Cpp20.h.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSessions\Module.AdvancedSessions.1.cpp.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSessions\Module.AdvancedSessions.2.cpp.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSessions\Module.AdvancedSessions.3.cpp.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSessions\Default.rc2.res"
+/OUT:"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSessions\UnrealEditor-AdvancedSessions.lib"

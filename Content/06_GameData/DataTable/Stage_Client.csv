@@ -1,0 +1,5 @@
+---,State,GroupID,Level,Room,LoadingImage,BGM,SpawnTracker,SpawnBoss,SpawnLimitTableID,StageRate
+"1001","Test","1","2","1001","","","110001","0","1001","10000"
+"1002","Test","1","2","0","","","110001","0","","0"
+"2001","Test","2","0","0","","","110001","0","","0"
+"2002","Test","2","0","0","","","110001","0","","0"

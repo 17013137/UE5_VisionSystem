@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-AdvancedSteamSessions.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Intermediate\Build\Win64\x64\prjnsEditor\Development\Engine\SharedPCH.Engine.Cpp20.h.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSteamSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSteamSessions\Module.AdvancedSteamSessions.cpp.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSteamSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSteamSessions\Default.rc2.res"
+/OUT:"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\AdvancedSteamSessions\Intermediate\Build\Win64\x64\UnrealEditor\Development\AdvancedSteamSessions\UnrealEditor-AdvancedSteamSessions.lib"

@@ -1,0 +1,5 @@
+---,State,GroupID,SpawnLimitType,RoomType,MonsterType,ItemType,SpawnLimit_Min,SpawnLimit_Max,Rate
+"10003","Test","1001","kSpawnLimitType_Room","kRoomType_Key","","","1","1","0"
+"10004","Test","1001","kSpawnLimitType_Room","kRoomType_Medical","","","1","3","2000"
+"10005","Test","1001","kSpawnLimitType_Room","kRoomType_Weapon","","","1","3","2000"
+"10006","Test","1001","kSpawnLimitType_Room","kRoomType_Boss","","","1","1","0"

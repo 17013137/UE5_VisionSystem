@@ -1,0 +1,5 @@
+﻿#include "NNDefine.h"
+
+DEFINE_LOG_CATEGORY(NNLog);
+DEFINE_LOG_CATEGORY(NNWarning);
+DEFINE_LOG_CATEGORY(NNError);

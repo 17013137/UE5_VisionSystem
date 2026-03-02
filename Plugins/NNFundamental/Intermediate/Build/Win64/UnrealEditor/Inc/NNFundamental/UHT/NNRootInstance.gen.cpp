@@ -1,0 +1,91 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "NNFundamental/Gameplay/NNRootInstance.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodeNNRootInstance() {}
+// Cross Module References
+	ENGINE_API UClass* Z_Construct_UClass_UGameInstance();
+	NNFUNDAMENTAL_API UClass* Z_Construct_UClass_UNNRootInstance();
+	NNFUNDAMENTAL_API UClass* Z_Construct_UClass_UNNRootInstance_NoRegister();
+	UPackage* Z_Construct_UPackage__Script_NNFundamental();
+// End Cross Module References
+	void UNNRootInstance::StaticRegisterNativesUNNRootInstance()
+	{
+	}
+	IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UNNRootInstance);
+	UClass* Z_Construct_UClass_UNNRootInstance_NoRegister()
+	{
+		return UNNRootInstance::StaticClass();
+	}
+	struct Z_Construct_UClass_UNNRootInstance_Statics
+	{
+		static UObject* (*const DependentSingletons[])();
+#if WITH_METADATA
+		static const UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[];
+#endif
+		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
+		static const UECodeGen_Private::FClassParams ClassParams;
+	};
+	UObject* (*const Z_Construct_UClass_UNNRootInstance_Statics::DependentSingletons[])() = {
+		(UObject* (*)())Z_Construct_UClass_UGameInstance,
+		(UObject* (*)())Z_Construct_UPackage__Script_NNFundamental,
+	};
+	static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UNNRootInstance_Statics::DependentSingletons) < 16);
+#if WITH_METADATA
+	const UECodeGen_Private::FMetaDataPairParam Z_Construct_UClass_UNNRootInstance_Statics::Class_MetaDataParams[] = {
+		{ "IncludePath", "Gameplay/NNRootInstance.h" },
+		{ "IsBlueprintBase", "false" },
+		{ "ModuleRelativePath", "Gameplay/NNRootInstance.h" },
+		{ "NotBlueprintType", "true" },
+	};
+#endif
+	const FCppClassTypeInfoStatic Z_Construct_UClass_UNNRootInstance_Statics::StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<UNNRootInstance>::IsAbstract,
+	};
+	const UECodeGen_Private::FClassParams Z_Construct_UClass_UNNRootInstance_Statics::ClassParams = {
+		&UNNRootInstance::StaticClass,
+		nullptr,
+		&StaticCppClassTypeInfo,
+		DependentSingletons,
+		nullptr,
+		nullptr,
+		nullptr,
+		UE_ARRAY_COUNT(DependentSingletons),
+		0,
+		0,
+		0,
+		0x009000A8u,
+		METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_UNNRootInstance_Statics::Class_MetaDataParams), Z_Construct_UClass_UNNRootInstance_Statics::Class_MetaDataParams)
+	};
+	UClass* Z_Construct_UClass_UNNRootInstance()
+	{
+		if (!Z_Registration_Info_UClass_UNNRootInstance.OuterSingleton)
+		{
+			UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_UNNRootInstance.OuterSingleton, Z_Construct_UClass_UNNRootInstance_Statics::ClassParams);
+		}
+		return Z_Registration_Info_UClass_UNNRootInstance.OuterSingleton;
+	}
+	template<> NNFUNDAMENTAL_API UClass* StaticClass<UNNRootInstance>()
+	{
+		return UNNRootInstance::StaticClass();
+	}
+	UNNRootInstance::UNNRootInstance(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
+	DEFINE_VTABLE_PTR_HELPER_CTOR(UNNRootInstance);
+	UNNRootInstance::~UNNRootInstance() {}
+	struct Z_CompiledInDeferFile_FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNRootInstance_h_Statics
+	{
+		static const FClassRegisterCompiledInInfo ClassInfo[];
+	};
+	const FClassRegisterCompiledInInfo Z_CompiledInDeferFile_FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNRootInstance_h_Statics::ClassInfo[] = {
+		{ Z_Construct_UClass_UNNRootInstance, UNNRootInstance::StaticClass, TEXT("UNNRootInstance"), &Z_Registration_Info_UClass_UNNRootInstance, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UNNRootInstance), 2084300846U) },
+	};
+	static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNRootInstance_h_3225637152(TEXT("/Script/NNFundamental"),
+		Z_CompiledInDeferFile_FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNRootInstance_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNRootInstance_h_Statics::ClassInfo),
+		nullptr, 0,
+		nullptr, 0);
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

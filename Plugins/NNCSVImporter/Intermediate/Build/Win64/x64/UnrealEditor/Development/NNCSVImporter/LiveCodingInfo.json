@@ -1,0 +1,13 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NNCSVImporter.cpp.obj": [
+			"EUW_CSVImporter.gen.cpp.obj",
+			"NNCSVImporter.init.gen.cpp.obj",
+			"DataTableMapper.cpp.obj",
+			"EUW_CSVImporter.cpp.obj",
+			"NNCSVImporter.cpp.obj",
+			"NNCSVImporterCore.cpp.obj"
+		]
+	}
+}

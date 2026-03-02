@@ -1,0 +1,9 @@
+---,State,GroupID,RoomType,Actor_Room,Actor_Corridor,DoorType,KeyItemTID,ButtonObjectTID,DoorHP,SpawnItem,SpawnMonster,GenerateRate,Vision
+"1001","Test","1001","kRoomType_Start","","","kDoorType_None","()","","0","","1001","100000","0"
+"1002","Test","1001","kRoomType_Normal","","","kDoorType_None","()","","0","","1001","300000","0"
+"1003","Test","1001","kRoomType_Normal","","","kDoorType_None","()","","0","","1001","300000","0"
+"1004","Test","1001","kRoomType_Normal","","","kDoorType_None","()","","0","","1001","400000","0"
+"1005","Test","1001","kRoomType_Key","","","kDoorType_Key","()","","0","","1001","100000","0"
+"1006","Test","1001","kRoomType_Weapon","","","kDoorType_Damage","()","","50","","1001","100000","1"
+"1007","Test","1001","kRoomType_Medical","","","kDoorType_Bomb","()","","100","","1001","100000","1"
+"1008","Test","1001","kRoomType_Boss","","","kDoorType_Key","()","","0","","0","100000","1"

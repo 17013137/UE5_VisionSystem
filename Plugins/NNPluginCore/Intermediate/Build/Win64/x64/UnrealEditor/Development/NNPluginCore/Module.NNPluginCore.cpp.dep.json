@@ -1,0 +1,35 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\projectns\\feature\\milestone_1\\dhhan_visionsystem_m\\prj_dir\\plugins\\nnplugincore\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\nnplugincore\\module.nnplugincore.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\projectns\\feature\\milestone_1\\dhhan_visionsystem_m\\prj_dir\\intermediate\\build\\win64\\x64\\prjnseditor\\development\\unrealed\\sharedpch.unrealed.cpp20.h.pch",
+        "Includes": [
+            "c:\\projectns\\feature\\milestone_1\\dhhan_visionsystem_m\\prj_dir\\plugins\\nnplugincore\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\nnplugincore\\definitions.nnplugincore.h",
+            "c:\\projectns\\feature\\milestone_1\\dhhan_visionsystem_m\\prj_dir\\plugins\\nnplugincore\\source\\nnplugincore\\private\\nnplugincore.cpp",
+            "c:\\projectns\\feature\\milestone_1\\dhhan_visionsystem_m\\prj_dir\\plugins\\nnplugincore\\source\\nnplugincore\\public\\nnplugincore.h",
+            "c:\\projectns\\feature\\milestone_1\\dhhan_visionsystem_m\\prj_dir\\plugins\\nnplugincore\\source\\nnplugincore\\private\\nnpluginutils.cpp",
+            "c:\\projectns\\feature\\milestone_1\\dhhan_visionsystem_m\\prj_dir\\plugins\\nnplugincore\\source\\nnplugincore\\public\\nnpluginutils.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\assetregistry\\public\\assetregistry\\assetregistrymodule.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\assetregistry\\public\\assetregistry\\iassetregistry.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\coreuobject\\public\\misc\\assetregistryinterface.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\assetregistry\\uht\\iassetregistry.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\editor\\unrealed\\public\\subsystems\\editorassetsubsystem.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\editorassetsubsystem.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\editor\\unrealed\\public\\filehelpers.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\editor\\unrealed\\public\\packagetools.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\packagetools.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\developer\\sourcecontrol\\public\\isourcecontrolprovider.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\developer\\sourcecontrol\\public\\isourcecontrolchangelist.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\developer\\sourcecontrol\\public\\isourcecontrolchangeliststate.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\developer\\sourcecontrol\\public\\isourcecontrolstate.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\developer\\sourcecontrol\\public\\isourcecontroloperation.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\developer\\sourcecontrol\\public\\sourcecontrolresultinfo.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealed\\uht\\filehelpers.generated.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\kismet\\kismetstringlibrary.h",
+            "c:\\program files\\epic games\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\kismetstringlibrary.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

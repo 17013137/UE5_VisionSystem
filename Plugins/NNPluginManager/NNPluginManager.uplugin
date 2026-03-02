@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "NNPluginManager",
+	"Description": "",
+	"Category": "NiceNewsPlugins",
+	"CreatedBy": "NiceNews",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.3.0",
+	"CanContainContent": true,
+	"Installed": false,
+	"EnabledByDefault": true,
+	"EditorCustomVirtualPath": "NiceNews/",	
+	"Modules": [
+		{
+			"Name": "NNPluginManager",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "NNPluginCore",
+			"Enabled": true
+		}
+	]
+}

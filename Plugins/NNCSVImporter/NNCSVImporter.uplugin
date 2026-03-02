@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "NNCSVImporter",
+	"Description": "",
+	"Category": "NiceNewsPlugins",
+	"CreatedBy": "NiceNews",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.3.0",
+	"CanContainContent": true,
+	"Installed": false,
+	"EnabledByDefault": true,
+	"EditorCustomVirtualPath": "NiceNews/",
+	"Modules": [
+		{
+			"Name": "NNCSVImporter",
+			"Type": "Editor",
+			"LoadingPhase": "PostDefault"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "NNPluginCore",
+			"Enabled": true
+		}
+	]
+}

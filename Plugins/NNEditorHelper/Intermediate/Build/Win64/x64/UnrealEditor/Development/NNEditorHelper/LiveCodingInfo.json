@@ -1,0 +1,20 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NNEditorHelper.cpp.obj": [
+			"AAU_AssetClassName.gen.cpp.obj",
+			"AAU_ComponentsSelect.gen.cpp.obj",
+			"AAU_DuplicateAll.gen.cpp.obj",
+			"AAU_LightChannel.gen.cpp.obj",
+			"NNEditorHelper.init.gen.cpp.obj",
+			"NNEditorHelperFunctionLibrary.gen.cpp.obj",
+			"AAU_ComponentsSelect.cpp.obj",
+			"AAU_LightChannel.cpp.obj",
+			"AAU_AssetClassName.cpp.obj",
+			"AAU_DuplicateAll.cpp.obj",
+			"NNEditorHelper.cpp.obj",
+			"NNEditorHelperCore.cpp.obj",
+			"NNEditorHelperFunctionLibrary.cpp.obj"
+		]
+	}
+}

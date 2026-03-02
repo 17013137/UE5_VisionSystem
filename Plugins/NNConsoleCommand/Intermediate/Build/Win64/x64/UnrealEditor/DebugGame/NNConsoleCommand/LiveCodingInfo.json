@@ -1,0 +1,15 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NNConsoleCommand.cpp.obj": [
+			"EUW_ConsoleCommand.gen.cpp.obj",
+			"NNConsoleCommand.init.gen.cpp.obj",
+			"NNConsoleCommandCore.gen.cpp.obj",
+			"UW_CommandCard.gen.cpp.obj",
+			"EUW_ConsoleCommand.cpp.obj",
+			"NNConsoleCommand.cpp.obj",
+			"NNConsoleCommandCore.cpp.obj",
+			"UW_CommandCard.cpp.obj"
+		]
+	}
+}

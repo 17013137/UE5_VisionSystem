@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-NNPluginCore.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Intermediate\Build\Win64\x64\prjnsEditor\Development\UnrealEd\SharedPCH.UnrealEd.Cpp20.h.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\NNPluginCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\NNPluginCore\Module.NNPluginCore.cpp.obj"
+"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\NNPluginCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\NNPluginCore\Default.rc2.res"
+/OUT:"C:\ProjectNS\feature\milestone_1\dhhan_VisionSystem_M\Prj_dir\Plugins\NNPluginCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\NNPluginCore\UnrealEditor-NNPluginCore.lib"

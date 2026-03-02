@@ -1,0 +1,12 @@
+---,State,Index
+"Tracker_Aggro_Attack","Test","(1)"
+"Tracker_Aggro_Hit","Test","(10)"
+"Tracker_Aggro_Interaction","Test","(0.500000)"
+"Tracker_Aggro_Root","Test","(0.500000)"
+"Tracker_Spawn_Aggro","Test","(100)"
+"Tracker_Spawn_Time","Test","(180)"
+"Tracker_Spawn_Room","Test","(5)"
+"Tracker_Spawn_Exit","Test","(30)"
+"Monster_Suspect_Time","Test","(15)"
+"kChaseType_Bluffing_Value","Test","(30)"
+"kAttackType_Stack_Value","Test","(15)"

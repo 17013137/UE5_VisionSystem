@@ -1,0 +1,128 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "Gameplay/NNStateBase.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef NNFUNDAMENTAL_NNStateBase_generated_h
+#error "NNStateBase.generated.h already included, missing '#pragma once' in NNStateBase.h"
+#endif
+#define NNFUNDAMENTAL_NNStateBase_generated_h
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_SPARSE_DATA
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_SPARSE_DATA_PROPERTY_ACCESSORS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_EDITOR_ONLY_SPARSE_DATA_PROPERTY_ACCESSORS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_RPC_WRAPPERS_NO_PURE_DECLS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_ACCESSORS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NNFUNDAMENTAL_API UStateBaseInterface(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NNFUNDAMENTAL_API UStateBaseInterface(UStateBaseInterface&&); \
+	NNFUNDAMENTAL_API UStateBaseInterface(const UStateBaseInterface&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NNFUNDAMENTAL_API, UStateBaseInterface); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UStateBaseInterface); \
+	DEFINE_ABSTRACT_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UStateBaseInterface) \
+	NNFUNDAMENTAL_API virtual ~UStateBaseInterface();
+
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_GENERATED_UINTERFACE_BODY() \
+private: \
+	static void StaticRegisterNativesUStateBaseInterface(); \
+	friend struct Z_Construct_UClass_UStateBaseInterface_Statics; \
+public: \
+	DECLARE_CLASS(UStateBaseInterface, UInterface, COMPILED_IN_FLAGS(CLASS_Abstract | CLASS_Interface), CASTCLASS_None, TEXT("/Script/NNFundamental"), NNFUNDAMENTAL_API) \
+	DECLARE_SERIALIZER(UStateBaseInterface)
+
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_GENERATED_BODY \
+	PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_GENERATED_UINTERFACE_BODY() \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_ENHANCED_CONSTRUCTORS \
+private: \
+	PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_INCLASS_IINTERFACE_NO_PURE_DECLS \
+protected: \
+	virtual ~IStateBaseInterface() {} \
+public: \
+	typedef UStateBaseInterface UClassType; \
+	typedef IStateBaseInterface ThisClass; \
+	virtual UObject* _getUObject() const { return nullptr; }
+
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_13_PROLOG
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_21_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_SPARSE_DATA \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_SPARSE_DATA_PROPERTY_ACCESSORS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_EDITOR_ONLY_SPARSE_DATA_PROPERTY_ACCESSORS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_ACCESSORS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_16_INCLASS_IINTERFACE_NO_PURE_DECLS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> NNFUNDAMENTAL_API UClass* StaticClass<class UStateBaseInterface>();
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_SPARSE_DATA
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_SPARSE_DATA_PROPERTY_ACCESSORS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_EDITOR_ONLY_SPARSE_DATA_PROPERTY_ACCESSORS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_RPC_WRAPPERS_NO_PURE_DECLS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_ACCESSORS
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesUNNStateBase(); \
+	friend struct Z_Construct_UClass_UNNStateBase_Statics; \
+public: \
+	DECLARE_CLASS(UNNStateBase, UObject, COMPILED_IN_FLAGS(0), CASTCLASS_None, TEXT("/Script/NNFundamental"), NO_API) \
+	DECLARE_SERIALIZER(UNNStateBase) \
+	virtual UObject* _getUObject() const override { return const_cast<UNNStateBase*>(this); }
+
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_ENHANCED_CONSTRUCTORS \
+	/** Standard constructor, called after all reflected properties have been initialized */ \
+	NO_API UNNStateBase(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	NO_API UNNStateBase(UNNStateBase&&); \
+	NO_API UNNStateBase(const UNNStateBase&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, UNNStateBase); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(UNNStateBase); \
+	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(UNNStateBase) \
+	NO_API virtual ~UNNStateBase();
+
+
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_30_PROLOG
+#define FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_SPARSE_DATA \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_SPARSE_DATA_PROPERTY_ACCESSORS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_EDITOR_ONLY_SPARSE_DATA_PROPERTY_ACCESSORS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_ACCESSORS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_INCLASS_NO_PURE_DECLS \
+	FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h_33_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> NNFUNDAMENTAL_API UClass* StaticClass<class UNNStateBase>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_ProjectNS_feature_milestone_1_dhhan_VisionSystem_M_Prj_dir_Plugins_NNFundamental_Source_NNFundamental_Gameplay_NNStateBase_h
+
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

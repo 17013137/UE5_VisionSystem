@@ -1,0 +1,5 @@
+---,State,GroupID,SpawnType,MonsterTableID,ItemTableID,Rate
+"10001","Test","1001","kSpawnType_Monster","100001","","50000"
+"10002","Test","1001","kSpawnType_Monster","100002","","20000"
+"10003","Test","1001","kSpawnType_Monster","100003","","20000"
+"10004","Test","1001","kSpawnType_Monster","100004","","10000"

@@ -1,0 +1,17 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NNPluginManager.cpp.obj": [
+			"EUW_PluginManager.gen.cpp.obj",
+			"NNPluginManager.init.gen.cpp.obj",
+			"NNPluginManagerCore.gen.cpp.obj",
+			"UG_PluginCard.gen.cpp.obj",
+			"EUW_PluginManager.cpp.obj",
+			"NNPluginManager.cpp.obj",
+			"NNPluginManagerCommands.cpp.obj",
+			"NNPluginManagerCore.cpp.obj",
+			"NNPluginManagerStyle.cpp.obj",
+			"UG_PluginCard.cpp.obj"
+		]
+	}
+}
